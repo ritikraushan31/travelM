@@ -1,0 +1,26 @@
+.home {
+  padding: 40px;
+  text-align: center;
+}
+
+.scroll-content {
+  margin-top: 30px;
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  min-width: 250px;
+  height: 150px;
+  background-color: #e0fbfc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
